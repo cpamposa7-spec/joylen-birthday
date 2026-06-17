@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Joylen ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="spine"></div>
+
+<div class="hearts">
+  <span style="left:6%; animation-duration:14s; animation-delay:0s;">🌸</span>
+  <span style="left:18%; animation-duration:18s; animation-delay:2s;">❤️</span>
+  <span style="left:30%; animation-duration:16s; animation-delay:4s;">💛</span>
+  <span style="left:46%; animation-duration:20s; animation-delay:1s;">🌹</span>
+  <span style="left:58%; animation-duration:15s; animation-delay:3s;">💕</span>
+  <span style="left:70%; animation-duration:19s; animation-delay:5s;">🌸</span>
+  <span style="left:82%; animation-duration:17s; animation-delay:2.5s;">💖</span>
+  <span style="left:92%; animation-duration:21s; animation-delay:0.5s;">❤️</span>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">JUNE 18, 2026</span>
+    <div class="photo-frame">
+      <img src="joylen.jpg" alt="Joylen">
+    </div>
+    <h1>Happy Birthday</h1>
+    <h2>Joylen (cutiepatotie) </h2>
+    <p class="subtitle typing-text"></p>
+    <a href="#letter" class="btn">Read My Letter 💌</a>
+  </div>
+</section>
+
+<!-- Letter -->
+<section id="letter">
+  <div class="page-wrap">
+    <div class="journal-page">
+      <h2>My Birthday Letter</h2>
+      <p>
+        Happy Birthday! 🎉
+
+I just want to thank God for your life and for all the blessings He has given you. I pray that He continues to guide you, protect you, and fill your heart with joy and peace as you start another year.
+You deserve all the happiness today because you're such a wonderful person. I'm really grateful to know you, and I hope this year brings you closer to your dreams and even closer to God.
+
+Enjoy your special day, and always remember that God loves you so much.
+
+Happy Birthday! 🤍🎂
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Romantic Quote -->
+<section class="quote-section">
+  <div class="quote-box">
+    <h2>A Special Thought</h2>
+    <p>Some people make the world brighter simply by being in it.</p>
+  </div>
+</section>
+
+<!-- Why You're Special -->
+<section class="special">
+  <h2>Why You're Special</h2>
+  <div class="cards">
+    <div class="card">
+      <span>😊</span>
+      <h3>Your Smile</h3>
+      <p>You brighten every room, and you turn even ordinary moments into something beautiful for me.</p>
+    </div>
+    <div class="card">
+      <span>💖</span>
+      <h3>Your Kindness</h3>
+      <p>Your caring heart leaves a lasting impact on me, and on everyone around you.</p>
+    </div>
+    <div class="card">
+      <span>✨</span>
+      <h3>Your Presence</h3>
+      <p>Being with you makes life feel lighter, happier, and more meaningful.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Birthday Wish -->
+<section>
+  <div class="page-wrap">
+    <div class="journal-page">
+      <h2>Psalm 37:4</h2>
+      <p>
+        Take delight in the Lord, and he will give you the desires of your heart. 
+
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Surprise -->
+<section class="surprise">
+  <button class="seal-btn" onclick="toggleReveal()">Click For A<br>Surprise ❤️</button>
+  <div class="reveal-message" id="revealMessage">
+    Happy Birthday Joylen ❤️<br><br>
+   I don't know the perfect way to say this, so I'll just be honest.
+I like you. The more I get to know you, the more I appreciate who you are. You make my days a little brighter, and I'm grateful that God allowed me to meet you. 
+ 🌹🤍
+  </div>
+</section>
+
+<!-- Final Message -->
+<section class="quote-section">
+  <div class="quote-box">
+    <h2>One More Thing</h2>
+    <p>
+      No matter where life takes you, never forget how amazing, beautiful, and
+      special you truly are. Today is your day enjoy every moment of it. ❤️
+    </p>
+  </div>
+</section>
+
+<!-- Footer -->
+<section class="footer">
+  <h2>Happy Birthday Again</h2>
+  <p>Made with love by Christian Pamposa</p>
+</section>
+
+<script>
+
+  /* Typing Effect */
+  const text = "May your day be filled with love, happiness, beautiful moments, and endless reasons to smile ❤️";
+  const typingTarget = document.querySelector(".typing-text");
+  let i = 0;
+  function typeWriter(){
+    if(i < text.length){
+      typingTarget.innerHTML += text.charAt(i);
+      i++;
+      setTimeout(typeWriter, 50);
+    }
+  }
+  typeWriter();
+
+  /* Surprise reveal */
+  function toggleReveal(){
+    document.getElementById("revealMessage").classList.toggle("show");
+  }
+
+</script>
+
+</body>
+</html>
